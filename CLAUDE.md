@@ -1,6 +1,7 @@
 # Cyclical Code-Review & Bug-Fix Sub-Agent System
 
 > Role: Agentic AI / Applied AI Engineer · Project 2
+> Build order: 28 of 40 · Status: not started
 
 ## Goal
 Build a LangGraph supervisor with specialized sub-agents (security auditor, test generator, diff reviewer) that inspects pull requests, runs tests in a sandbox, and iterates until checks pass.
